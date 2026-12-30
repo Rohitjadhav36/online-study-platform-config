@@ -49,3 +49,9 @@ management:
     web:
       exposure:
         include: health,info
+
+keycloak:
+  server-url: http://localhost:8181
+  realm: studyhub
+  client-id: media-service
+  client-secret: ${MEDIA_SERVICE_CLIENT_SECRET}
