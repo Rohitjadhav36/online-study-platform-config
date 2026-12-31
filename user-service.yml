@@ -20,6 +20,11 @@ spring:
           keycloak:
             token-uri: http://localhost:8181/realms/studyhub/protocol/openid-connect/token
 
+  cloud:
+    openfeign:
+      oauth2:
+        enabled: true
+        clientRegistrationId: media-service 
 
   datasource:
     url: jdbc:mysql://localhost:3306/online_study_user_db
