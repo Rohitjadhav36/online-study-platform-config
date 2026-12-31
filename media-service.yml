@@ -51,4 +51,9 @@ management:
         include: health,info
 
 
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.cloud.openfeign: DEBUG
+
 
