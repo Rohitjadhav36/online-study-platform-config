@@ -7,6 +7,7 @@ spring:
       resourceserver:
         jwt:
           issuer-uri: http://localhost:8181/realms/studyhub
+
       client:
         registration:
           media-service:
@@ -14,6 +15,7 @@ spring:
             client-id: user-service
             client-secret: ${USER_SERVICE_CLIENT_SECRET}
             authorization-grant-type: client_credentials
+
         provider:
           keycloak:
             token-uri: http://localhost:8181/realms/studyhub/protocol/openid-connect/token
