@@ -22,7 +22,7 @@ spring:
             - id: user-service
               uri: lb://USER-SERVICE
               predicates:
-                - Path=/api/v1/users/**,/api/v1/super-admin/**,/api/v1/admin/**,/api/v1/**,/internal/admin-assignments/**,
+                - Path=/api/v1/users/**,/api/v1/super-admin/**,/api/v1/admin/**,/internal/admin-assignments/**,/api/v1/instructor-onboarding/**,/api/v1/admin-onboarding/**,/api/v1/instructor-applications/**,/api/v1/admin-applications/**,/api/v1/instructor/**,/api/v1/instructor-invitations/**,/api/v1/admin-invitations/**
 
             - id: media-service
               uri: lb://MEDIA-SERVICE
@@ -36,7 +36,7 @@ spring:
             - id: course-service
               uri: lb://COURSE-SERVICE
               predicates:
-                - Path=/api/v1/courses/**,/api/v1/sections/**,/api/v1/lessons/**,/api/v1/categories/**,/api/v1/admin/**,/api/v1/courses/**/learning-outcomes/**,/api/v1/enrollments/**
+                - Path=/api/v1/courses/**,/api/v1/sections/**,/api/v1/lessons/**,/api/v1/categories/**,/api/v1/admin/**,/api/v1/enrollments/**
 eureka:
   client:
     service-url:
