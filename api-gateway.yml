@@ -22,7 +22,7 @@ spring:
             - id: user-service
               uri: lb://USER-SERVICE
               predicates:
-                - Path=/api/v1/users/**,/api/v1/super-admin/**,/api/v1/admin/**,/internal/admin-assignments/**,/api/v1/instructor-onboarding/**,/api/v1/admin-onboarding/**,/api/v1/instructor-applications/**,/api/v1/admin-applications/**,/api/v1/instructor/**,/api/v1/instructor-invitations/**,/api/v1/admin-invitations/**
+                - Path=/api/v1/users/**,/api/v1/super-admin/**,/api/v1/admin/**,/internal/admin-assignments/**,/api/v1/instructor-onboarding/**,/api/v1/admin-onboarding/**,/api/v1/instructor-applications/**,/api/v1/admin-applications/**,/api/v1/instructor/**,/api/v1/instructor-invitations/**,/api/v1/admin-invitations/**,/api/v1/students/**
 
             - id: media-service
               uri: lb://MEDIA-SERVICE
