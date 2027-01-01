@@ -1,3 +1,4 @@
+
 server:
   port: 8081
 
@@ -24,7 +25,7 @@ spring:
     openfeign:
       oauth2:
         enabled: true
-        clientRegistrationId: media-service 
+        clientRegistrationId: media-service
 
   datasource:
     url: jdbc:mysql://localhost:3306/online_study_user_db
@@ -58,4 +59,9 @@ studyhub:
   frontend:
     base-url: http://localhost:5173
 
-
+# Custom Keycloak configuration
+keycloak:
+  server-url: http://localhost:8181
+  realm: studyhub
+  client-id: user-service
+  client-secret: ${USER_SERVICE_CLIENT_SECRET}
