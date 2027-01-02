@@ -37,6 +37,12 @@ spring:
               uri: lb://COURSE-SERVICE
               predicates:
                 - Path=/api/v1/courses/**,/api/v1/sections/**,/api/v1/lessons/**,/api/v1/categories/**,/api/v1/admin/**,/api/v1/enrollments/**,/api/v1/instructor-courses/**
+
+  servlet:
+    multipart:
+      max-file-size: 500MB
+      max-request-size: 520MB
+      
 eureka:
   client:
     service-url:
