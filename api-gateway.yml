@@ -36,7 +36,7 @@ spring:
             - id: course-service
               uri: lb://COURSE-SERVICE
               predicates:
-                - Path=/api/v1/courses/**,/api/v1/sections/**,/api/v1/lessons/**,/api/v1/categories/**,/api/v1/admin/**,/api/v1/enrollments/**
+                - Path=/api/v1/courses/**,/api/v1/sections/**,/api/v1/lessons/**,/api/v1/categories/**,/api/v1/admin/**,/api/v1/enrollments/**,/api/v1/instructor-courses/**
 eureka:
   client:
     service-url:
